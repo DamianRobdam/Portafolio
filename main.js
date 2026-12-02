@@ -46,9 +46,9 @@ function animateCounter(el, end, suffix, duration = 1800) {
 }
 const statsObs = new IntersectionObserver(entries => {
   if (entries[0].isIntersecting) {
-    animateCounter(document.getElementById('s1'), 150, '+');
-    animateCounter(document.getElementById('s2'), 183, '+');
-    animateCounter(document.getElementById('s3'), 9,  '+');
+    animateCounter(document.getElementById('s1'), 199, '+');
+    animateCounter(document.getElementById('s2'), 382, '+');
+    animateCounter(document.getElementById('s3'), 11, '+');
     animateCounter(document.getElementById('s4'), 3,   '+');
     statsObs.disconnect();
   }
